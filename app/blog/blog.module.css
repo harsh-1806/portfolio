@@ -1,0 +1,30 @@
+.page {
+    padding-top: 120px;
+    padding-bottom: var(--space-4xl);
+    padding-left: var(--space-xl);
+    padding-right: var(--space-xl);
+    min-height: 80vh;
+    position: relative;
+    z-index: 1;
+}
+
+.heading {
+    font-family: var(--font-mono);
+    font-size: 2.5rem;
+    margin-bottom: var(--space-md);
+    background: linear-gradient(90deg, var(--text-primary), var(--accent-purple));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.subtitle {
+    color: var(--text-secondary);
+    max-width: 600px;
+}
+
+.empty {
+    text-align: center;
+    padding: 100px 0;
+    color: var(--text-muted);
+}

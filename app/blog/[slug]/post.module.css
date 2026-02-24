@@ -1,0 +1,128 @@
+.page {
+    padding-top: 120px;
+    max-width: 800px;
+    margin: 0 auto;
+    padding-bottom: 100px;
+    padding-left: var(--space-xl);
+    padding-right: var(--space-xl);
+    position: relative;
+    z-index: 1;
+}
+
+.backLink {
+    font-family: var(--font-mono);
+    color: var(--accent-cyan);
+    font-size: 0.9rem;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 40px;
+    transition: opacity 0.2s;
+}
+
+.backLink:hover {
+    opacity: 0.7;
+}
+
+.header {
+    margin-bottom: 40px;
+}
+
+.date {
+    font-family: var(--font-mono);
+    color: var(--text-muted);
+    font-size: 0.9rem;
+}
+
+.title {
+    font-family: var(--font-mono);
+    font-size: clamp(2rem, 5vw, 3rem);
+    line-height: 1.2;
+    margin-top: 12px;
+    margin-bottom: 24px;
+    color: var(--text-primary);
+}
+
+.tags {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+.tag {
+    font-family: var(--font-mono);
+    font-size: 0.75rem;
+    color: var(--accent-purple);
+    background: var(--accent-purple-dim);
+    padding: 4px 12px;
+    border-radius: 100px;
+}
+
+/* Blog article content */
+.content {
+    color: var(--text-secondary);
+    line-height: 1.8;
+    font-size: 1.1rem;
+}
+
+.content h2 {
+    color: var(--text-primary);
+    margin: 40px 0 20px;
+    font-family: var(--font-mono);
+}
+
+.content h3 {
+    color: var(--text-primary);
+    margin: 30px 0 15px;
+    font-family: var(--font-mono);
+}
+
+.content p {
+    margin-bottom: 24px;
+}
+
+.content ul {
+    margin-bottom: 24px;
+    padding-left: 20px;
+    list-style: disc;
+}
+
+.content li {
+    margin-bottom: 8px;
+}
+
+.content code {
+    background: var(--bg-card);
+    padding: 2px 6px;
+    border-radius: 4px;
+    font-family: var(--font-mono);
+    font-size: 0.9em;
+    color: var(--accent-cyan);
+}
+
+.content pre {
+    background: var(--bg-card);
+    padding: 20px;
+    border-radius: 12px;
+    overflow-x: auto;
+    margin-bottom: 24px;
+    border: 1px solid var(--border-color);
+}
+
+.content pre code {
+    background: none;
+    padding: 0;
+    color: inherit;
+}
+
+.content strong {
+    color: var(--text-primary);
+}
+
+.content blockquote {
+    border-left: 4px solid var(--accent-cyan);
+    padding-left: 20px;
+    font-style: italic;
+    margin-bottom: 24px;
+    color: var(--text-muted);
+}
